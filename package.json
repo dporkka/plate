@@ -126,7 +126,7 @@
     "tinyglobby": "0.2.14",
     "ts-jest": "29.3.4",
     "tsup": "8.5.0",
-    "turbo": "2.5.4",
+    "turbo": "2.9.14",
     "turbowatch": "2.29.4",
     "typescript": "5.8.3"
   },
